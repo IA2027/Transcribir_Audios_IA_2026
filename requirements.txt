@@ -1,0 +1,5 @@
+customtkinter
+google-genai
+python-dotenv
+pillow
+reportlab
